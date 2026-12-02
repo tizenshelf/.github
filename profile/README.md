@@ -21,8 +21,8 @@
   <img src="assets/hero.webp" width="800" alt="The TizenShelf mark and name, the icons of the apps in its catalog, and My apps on a TV." />
 </p>
 
-TizenShelf is a free app store for Samsung TVs with Tizen. Pick Jellyfin,
-Moonlight, TizenTube and more with the remote. Each app gets its own tile on the
+TizenShelf is a free app store for Samsung TVs with Tizen. Pick TizenTube,
+Nuvio and more with the remote. Each app gets its own tile on the
 home screen. You need a computer once. After that, the TV installs and updates
 apps itself. No account and no telemetry.
 
@@ -41,7 +41,8 @@ apps itself. No account and no telemetry.
 - Every app version is pinned by its SHA-256 and size.
 - Every version is scanned: ClamAV, VirusTotal, YARA rules, OSV and a run in a
   TV emulator. Listed apps are scanned again every week.
-- A person reviews each new app. Badges show how far the review went.
+- Apps with the Reviewed badge (TizenTube and Nuvio today) were read by a
+  person. The others are scanned, marked Community and hidden by default.
 - The catalog is signed with Sigstore by its own workflow, with no keys to
   steal. Each signature is in the public Rekor log.
 - The TV checks every signature and hash before it installs anything.
