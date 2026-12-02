@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/tizenshelf/tizenshelf/releases/latest">Download</a> ·
   <a href="https://tizenshelf.github.io/tizenshelf/">Website</a> ·
   <a href="https://tizenshelf.github.io/tizenshelf/apps.html">Apps</a> ·
   <a href="https://tizenshelf.github.io/tizenshelf/safety.html">How your TV stays safe</a> ·
