@@ -21,13 +21,22 @@ tile on the home screen. There is no account and no telemetry. Every app
 version is pinned by its hash, scanned and signed in public, and the TV checks
 it before it installs anything.
 
-[Download the installer](https://github.com/tizenshelf/tizenshelf/releases/latest) or read more on the
-[website](https://tizenshelf.github.io/tizenshelf/).
+Download the installer for the phone or computer you will use:
+
+- **Android phone**: [Download](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-android.apk)
+- **Windows**: [Most PCs](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-windows-x64.exe) or
+  [Arm](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-windows-arm64.exe)
+- **Mac**: [Apple silicon](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-macos-arm64.tar.gz) or
+  [Intel](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-macos-x64.tar.gz)
+- **Linux**: [Most PCs](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-linux-x64.tar.gz) or
+  [Arm](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-linux-arm64.tar.gz)
+
+The [website](https://tizenshelf.github.io/tizenshelf/) shows the steps that follow.
 
 ## Projects
 
 - [tizenshelf](https://github.com/tizenshelf/tizenshelf): the store on the TV,
-  the installers for Android, Windows, macOS and Linux, and the `tizenshelf`
+  the installers for Android, Windows, Mac and Linux, and the `tizenshelf`
   command for app authors.
 - [tizenshelf-catalog](https://github.com/tizenshelf/tizenshelf-catalog): the
   signed list of apps, one file per app, pinned to one version.
