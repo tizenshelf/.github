@@ -1,20 +1,29 @@
-![The TizenShelf store on a Samsung TV, showing its apps as a grid. A phone beside it shows the installer's last step.](https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/site/assets/screens/lockup-1600.jpg)
+<img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/site/assets/screens/lockup-1600.jpg" width="640" alt="The TizenShelf store on a Samsung TV, showing its apps as a grid. A phone beside it shows the installer's last step.">
 
-TizenShelf is a free app store for Samsung TVs. You install it once, from an
-Android phone or a computer, and from then on you choose apps with the
-remote. Each app gets its own tile on the TV's home screen, and the TV checks
-every app against a signed, public catalog before it installs it. There is
-no TizenShelf account and no telemetry.
+TizenShelf is a free, open-source app store for Samsung Tizen TVs: install
+it once from a phone or a computer, then choose apps with the remote. Every
+app is checked against a signed, public catalog. No account, no telemetry.
 
-Download the installer for the device you will use:
+[![Latest release](https://img.shields.io/github/v/release/tizenshelf/tizenshelf?label=release)](https://github.com/tizenshelf/tizenshelf/releases/latest)
+[![CI](https://img.shields.io/github/actions/workflow/status/tizenshelf/tizenshelf/ci.yml?branch=main&label=CI)](https://github.com/tizenshelf/tizenshelf/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/tizenshelf/tizenshelf?label=OpenSSF%20Scorecard)](https://scorecard.dev/viewer/?uri=github.com/tizenshelf/tizenshelf)
+[![Licence: GPL-3.0](https://img.shields.io/github/license/tizenshelf/tizenshelf?label=licence)](https://github.com/tizenshelf/tizenshelf/blob/main/LICENSE)
+[![Signed with Sigstore](https://img.shields.io/badge/signed-Sigstore-informational)](https://tizenshelf.github.io/tizenshelf/docs/trust.html)
 
-- **Android phone**: [Download](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-android.apk)
-- **Windows**: [Most PCs](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-windows-x64.exe) or
-  [Arm](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-windows-arm64.exe)
-- **Mac**: [Apple silicon](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-macos-arm64.tar.gz) or
-  [Intel](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-macos-x64.tar.gz)
-- **Linux**: [Most PCs](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-linux-x64.tar.gz) or
-  [Arm](https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-linux-arm64.tar.gz)
+| System                                                                                                                                                     | Download                                          |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| <img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/docs/assets/platform/android.svg" width="20" alt="Android phone"> **Android phone** | [Download][android]                               |
+| <img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/docs/assets/platform/windows.svg" width="20" alt="Windows"> **Windows**             | [Most PCs][windows-x64] · [Arm][windows-arm64]    |
+| <img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/docs/assets/platform/macos.svg" width="20" alt="Mac"> **Mac**                       | [Apple silicon][macos-arm64] · [Intel][macos-x64] |
+| <img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/docs/assets/platform/linux.svg" width="20" alt="Linux"> **Linux**                   | [Most PCs][linux-x64] · [Arm][linux-arm64]        |
+
+[android]: https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-android.apk
+[windows-x64]: https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-windows-x64.exe
+[windows-arm64]: https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-windows-arm64.exe
+[macos-arm64]: https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-macos-arm64.tar.gz
+[macos-x64]: https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-macos-x64.tar.gz
+[linux-x64]: https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-linux-x64.tar.gz
+[linux-arm64]: https://github.com/tizenshelf/tizenshelf/releases/latest/download/tizenshelf-installer-linux-arm64.tar.gz
 
 [Getting started](https://tizenshelf.github.io/tizenshelf/docs/getting-started.html)
 walks through the rest, and the
