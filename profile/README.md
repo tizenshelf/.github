@@ -1,19 +1,18 @@
-Open-source apps for Samsung TVs. Install and update them with the remote.
+<h1 align="center"><img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/site/assets/mark.svg" width="56" height="56" alt=""><br>TizenShelf</h1>
 
-**[Get TizenShelf](https://github.com/tizenshelf/tizenshelf#install)** ·
-**[See the apps](https://tizenshelf.github.io/tizenshelf/apps.html)** ·
-**[Website](https://tizenshelf.github.io/tizenshelf/)**
+<p align="center">Apps for your Samsung TV. Free and open source.</p>
 
-<img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/site/assets/screens/home-1600.jpg" alt="The TizenShelf store on a TV: TizenTube featured, then the apps.">
+<p align="center">
+<a href="https://tizenshelf.github.io/tizenshelf/install.html"><b>Install</b></a> ·
+<a href="https://tizenshelf.github.io/tizenshelf/apps.html"><b>Apps</b></a> ·
+<a href="https://tizenshelf.github.io/tizenshelf/"><b>Website</b></a>
+</p>
 
-## Repositories
+<p align="center"><a href="https://tizenshelf.github.io/tizenshelf/"><img src="https://raw.githubusercontent.com/tizenshelf/tizenshelf/main/site/assets/product/home.webp" alt="The TizenShelf store on a TV: Nuvio in large with Install and Details, and below it a row of apps."></a></p>
 
-- **[tizenshelf](https://github.com/tizenshelf/tizenshelf)**: the store on the TV, the installers
-  and the `tizenshelf` command.
-- **[tizenshelf-catalog](https://github.com/tizenshelf/tizenshelf-catalog)**: the signed list of
-  apps, one file per app. List your app here.
-- **[tv-harness](https://github.com/tizenshelf/tv-harness)**: runs a TV web app on your computer as
-  a TV runs it.
+- **[tizenshelf](https://github.com/tizenshelf/tizenshelf)**: the store and its installers.
+- **[tizenshelf-catalog](https://github.com/tizenshelf/tizenshelf-catalog)**: the signed list of apps. Add yours here.
+- **[tv-harness](https://github.com/tizenshelf/tv-harness)**: a Samsung TV on your computer, to build and test.
 
 ## Help
 
